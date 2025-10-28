@@ -1,0 +1,37 @@
+h1{
+    font-weight: 400;
+    font-family: 'Linux Libertine', 'Georgia', 'Times', 'Source Serif 4', serif;
+}
+.h2{
+    border-bottom: 1px solid grey;
+}
+h2{
+    color: darkgray;
+}
+p{
+    text-align: justify;
+    line-height: 24px;
+    font-family: sans-serif;
+    text-indent: 24px;
+}
+.fl{
+    float: right;
+    border: 1px grey solid;
+    padding: 5px;
+}
+.fl figcaption{
+    color: #222;
+    font-family: sans-serif;
+}
+.a1{
+    text-decoration: none;
+}
+.a1:hover{
+    text-decoration-line: underline;
+}
+.a1:active{
+    color: navy;
+}
+.a1:visited{
+    color: green;
+}

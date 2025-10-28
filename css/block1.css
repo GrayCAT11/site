@@ -1,0 +1,37 @@
+body{
+    background-color: lightslategray;
+}
+p{
+    background-color: grey;
+    color: darkgrey;
+    font-size: 50px;
+    text-align: center;
+}
+img{
+    width: 50%;
+    display: block;
+    margin: auto;
+}
+span{
+    border: 2px dotted black;
+    font-style: italic;
+}
+ul{
+    list-style: none;
+    
+}
+ul li{
+    display: inline-block;
+    border: dashed black 5px;
+    padding: 5px 10px;
+    font-size: 24px;
+    background-color: gray;
+    color: black;
+}
+ul li:hover{
+    background-color: white;
+    color: darkblue;
+} 
+a{
+    text-decoration: none;
+}

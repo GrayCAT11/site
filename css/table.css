@@ -1,0 +1,40 @@
+body{
+    background-color: lightgreen;
+}
+p{
+    font-size: 50px;
+    color: yellowgreen;
+    background-color: navy;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+table{
+ border: 5px royalblue double;
+ font-size: 30px;
+ width: 50%;
+}
+th,td{
+    border: 2px midnightblue solid;
+    width: 25%;
+}
+tr:hover{
+    background-color: forestgreen;
+}
+td:hover{
+    font-size: 1.2em;
+    text-align: center;
+    font-weight: 700;
+    background-image: url(https://media.tenor.com/UZswyok8T-oAAAAM/pride-rainbow.gif);
+}
+tr:nth-child(odd){
+    background-color: lightseagreen;
+}
+tr:nth-child(even){
+    background-color: lightskyblue;
+}
+caption{
+    text-transform: uppercase;
+    color: lightyellow;
+    font-weight: 700;
+    background: linear-gradient(to left, red,orange,yellow,green,blue,purple,);
+}

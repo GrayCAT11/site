@@ -1,0 +1,21 @@
+div{
+    width: 200px;
+    height: 200px;
+    background-color: forestgreen;
+}
+@keyframes myAnimation1 {
+    from {background-color: forestgreen;}
+    to {background-color: lightgreen;}
+    animation-iterative-count: infinite
+}
+#d1 {
+    animation-name: myAnimation1;
+    animation-duration: 15s;
+}
+#d2 {
+    animation-name: myAnimation2;
+    animation-duration: 8s;
+}
+@keyframes myAnimation {
+    
+}

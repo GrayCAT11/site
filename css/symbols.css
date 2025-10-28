@@ -1,0 +1,53 @@
+body{
+    background-color: darkseagreen;
+}
+p{ 
+font-size: 50px;
+color: teal;
+background-color: cornflowerblue;
+}
+.ex1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+}
+.ex2{
+    font-family: cursive;
+    font-weight: 900;
+}
+e.x3{
+    font-family: 'Lobster',cursive;
+}
+.ex4{
+    font-family: 'Rubik Gemstones',cursive;
+}
+.ex5{
+    font-family: 'Rubik Wet Paint',cursive;
+    color: mediumseagreen;
+    background-color: midnightblue;
+}
+.ex6{
+    text-shadow: 0 0 10px dodgerblue;
+}
+.ex7{
+    text-shadow: 3px -3px seagreen;
+    text-transform: uppercase;
+}
+.ex8{
+    text-shadow: 1px 1px 2px steelblue, 0 0 1em darkcyan, 0 0 0.2em cornflowerblue;
+    color: turquoise;
+    font: 2.5em Georgia, serif;
+    background-color: mediumseagreen;
+}
+.ex9{
+    text-decoration: underline;
+    
+}
+.ex10{
+    font-family: "Great Vibes", cursive;
+}
+.ex11{
+    font-family: "Ponomar", system-ui
+}
+.ex12{
+    font-family: "Rubik Moonrocks", sans-serif;
+}
